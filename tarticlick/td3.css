@@ -1,0 +1,44 @@
+#gamecontainer {
+    width: 90vw;
+    height: 80vh;
+    border: 2px solid black;
+    margin: auto;
+    position: relative;
+
+}
+
+#tartiflette {
+    width: 100px;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.modal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.438);
+}
+
+.modal-content {
+    background-color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    div {
+        border: 1px solid black;
+        padding: 5px;
+    }
+}
+
+.hidden {
+    display: none;
+}

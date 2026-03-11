@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculatrice IMC</title>
+    <link rel="stylesheet" href="td1.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Calculatrice IMC</h1>
+        <!--formulaire pour saisir poids + taille (moi on me dit que je suis en surpoids apparemment... :<)-->
+        <form id="imcForm">
+            <label for="weight">Poids (kg):</label> <!--label pour le poids-->
+            <input type="number" id="weight" name="poids" required> <!--input pour le poids-->
+            <label for="height">Taille (cm):</label> <!--label pour la taille-->
+            <input type="number" id="height" name="taille" required> <!--input pour la taille-->
+            <button type="submit">Calculer IMC</button> <!--bouton pour calculer l'IMC-->
+        </form>
+        <!--affichage du résultat de l'imc-->
+        <div id="resultat"></div>
+    </div>
+    <!--le lien vers mon fichier js pour les trucs de logique calcul-->
+    <script src="td1.js"></script>
+</body>
+</html>
